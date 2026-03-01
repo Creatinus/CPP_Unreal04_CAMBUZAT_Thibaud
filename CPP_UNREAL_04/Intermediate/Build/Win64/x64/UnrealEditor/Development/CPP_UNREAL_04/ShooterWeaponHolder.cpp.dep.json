@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\variant_shooter\\weapons\\shooterweaponholder.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\cpp_unreal_04editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpp_unreal_04\\definitions.cpp_unreal_04.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\variant_shooter\\weapons\\shooterweaponholder.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\unrealeditor\\inc\\cpp_unreal_04\\uht\\shooterweaponholder.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

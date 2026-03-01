@@ -1,0 +1,14 @@
+{
+	"Targets": [
+		{
+			"Name": "CPP_UNREAL_04",
+			"Path": "..\\Source\\CPP_UNREAL_04.Target.cs",
+			"Type": "Game"
+		},
+		{
+			"Name": "CPP_UNREAL_04Editor",
+			"Path": "..\\Source\\CPP_UNREAL_04Editor.Target.cs",
+			"Type": "Editor"
+		}
+	]
+}

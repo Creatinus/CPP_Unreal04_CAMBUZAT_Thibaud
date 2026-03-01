@@ -1,0 +1,8 @@
+{
+	"SourceFiles": [
+		"C:\\EArtSup\\UE_5.6\\Projects\\CPP_UNREAL_04\\Source\\CPP_UNREAL_04\\CPP_UNREAL_04.Build.cs",
+		"C:\\EArtSup\\UE_5.6\\Projects\\CPP_UNREAL_04\\Source\\CPP_UNREAL_04.Target.cs",
+		"C:\\EArtSup\\UE_5.6\\Projects\\CPP_UNREAL_04\\Source\\CPP_UNREAL_04Editor.Target.cs"
+	],
+	"EngineVersion": "5.6.1"
+}

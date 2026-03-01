@@ -1,0 +1,19 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\cpp_unreal_04gamemode.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\cpp_unreal_04editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpp_unreal_04\\definitions.cpp_unreal_04.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\cpp_unreal_04gamemode.h",
+            "c:\\eartsup\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\gameframework\\gamemodebase.h",
+            "c:\\eartsup\\ue_5.6\\engine\\source\\runtime\\engine\\classes\\engine\\serverstatreplicator.h",
+            "c:\\eartsup\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\serverstatreplicator.generated.h",
+            "c:\\eartsup\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\engine\\uht\\gamemodebase.generated.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\unrealeditor\\inc\\cpp_unreal_04\\uht\\cpp_unreal_04gamemode.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

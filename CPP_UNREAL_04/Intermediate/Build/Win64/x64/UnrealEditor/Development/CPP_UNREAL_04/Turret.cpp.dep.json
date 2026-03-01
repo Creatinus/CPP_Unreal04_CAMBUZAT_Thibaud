@@ -1,0 +1,22 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\turret.cpp",
+        "ProvidedModule": "",
+        "PCH": "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\cpp_unreal_04editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\cpp_unreal_04\\definitions.cpp_unreal_04.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\turret.h",
+            "c:\\eartsup\\ue_5.6\\engine\\source\\runtime\\gameplaytags\\classes\\gameplaytagcontainer.h",
+            "c:\\eartsup\\ue_5.6\\engine\\source\\runtime\\core\\public\\misc\\comparisonutility.h",
+            "c:\\eartsup\\ue_5.6\\engine\\intermediate\\build\\win64\\unrealeditor\\inc\\gameplaytags\\uht\\gameplaytagcontainer.generated.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\health.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\unrealeditor\\inc\\cpp_unreal_04\\uht\\health.generated.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\unrealeditor\\inc\\cpp_unreal_04\\uht\\turret.generated.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\source\\cpp_unreal_04\\flagmanager.h",
+            "c:\\eartsup\\ue_5.6\\projects\\cpp_unreal_04\\intermediate\\build\\win64\\unrealeditor\\inc\\cpp_unreal_04\\uht\\flagmanager.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
